@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# Runtime dependencies for the Google Maps "No-Website" lead scraper.
+# Pinned with lower bounds to stay reproducible while allowing patch updates.
+# ---------------------------------------------------------------------------
+
+# Browser automation (headless Chromium). After installing, run:
+#   playwright install chromium
+playwright>=1.44.0
+
+# Data wrangling + export to CSV / Excel.
+pandas>=2.2.0
+
+# Excel (.xlsx) writer engine used by pandas.DataFrame.to_excel().
+openpyxl>=3.1.0
+
+# Forward/reverse geocoding (City / Area -> GPS) via OpenStreetMap Nominatim.
+geopy>=2.4.0
